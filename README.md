@@ -47,7 +47,7 @@ _Она находится внутри этого репозитория_
 1. Установите официальный плагин:
 
     ```bash
-    npm install -D @vite-pwa/vite-plugin
+    npm install -D @vite-plugin-pwa
     ```
 
 2. Откройте `vite.config.js` и настройте плагин:
@@ -55,7 +55,7 @@ _Она находится внутри этого репозитория_
     ```js
     import { defineConfig } from 'vite'
     import react from '@vitejs/plugin-react'
-    import { VitePWA } from '@vite-pwa/vite-plugin'
+    import { VitePWA } from 'vite-plugin-pwa'
 
     export default defineConfig({
         plugins: [
