@@ -47,7 +47,7 @@ _Она находится внутри этого репозитория_
 1. Установите официальный плагин:
 
     ```bash
-    npm install -D @vite-plugin-pwa
+    npm install -D vite-plugin-pwa
     ```
 
 2. Откройте `vite.config.js` и настройте плагин:
